@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iznajmljivanje Korpe za Rad na Visini | Makazaste Platforme</title>
+<meta name="description" content="Iznajmljivanje korpe za rad na visini po povoljnim cenama. Kamioni sa korpom, makazaste platforme i makazasta platforma za rad na visini. Rent Move Logistic – Šid, Sremska Mitrovica, Beograd, Novi Sad i cela Srbija.">
+<meta name="keywords" content="iznajmljivanje korpe za rad na visini cena, iznajmljivanje korpe za rad na visini, kamioni sa korpom, makazaste platforme, makazasta platforma, najam platformi, Šid, Sremska Mitrovica, Beograd">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preload" href="fonts/Inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Oswald-600.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('fonts/Oswald-400.ttf') format('ttf');
+    font-weight: 400;
+    font-display:swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('fonts/Oswald-500.ttf') format('ttf');
+    font-weight: 500;
+    font-display:swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('fonts/Oswald-600.ttf') format('ttf');
+    font-weight: 600;
+    font-display:swap;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    src: url('fonts/Oswald-700.ttf') format('ttf');
+    font-weight: 700;
+    font-display:swap;
+}
+
+
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter-400.woff2') format('woff2');
+    font-weight: 400;
+    font-display:swap;
+}
+
+
+
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter-600.woff2') format('woff2');
+    font-weight: 600;
+    font-display:swap;
+}
+
+
+
+  :root{
+    --navy:#0B2A47;
+    --navy-dark:#081C30;
+    --navy-mid:#123B60;
+    --amber:#F5A623;
+    --amber-dark:#8A5A00;
+    --cream:#F7F5EF;
+    --white:#FFFFFF;
+    --gray:#5B6472;
+    --line:#E5E1D6;
+    --ink:#12202E;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Inter',sans-serif; color:var(--ink); background:var(--cream); line-height:1.6;}
+  body.menu-open{overflow:hidden;} 
+  h1,h2,h3,h4{font-family:'Oswald',sans-serif; text-transform:uppercase; letter-spacing:0.02em; color:var(--navy); font-weight:600;}
+  img{display:block; max-width:100%;}
+  a{text-decoration:none; color:inherit;}
+  .wrap{max-width:1200px; margin:0 auto; padding:0 32px;}
+  .eyebrow{font-family:'Oswald',sans-serif; font-size:13px; letter-spacing:0.18em; text-transform:uppercase; color:var(--amber-dark); font-weight:600; margin-bottom:10px; display:flex; align-items:center; gap:10px;}
+  .eyebrow::before{content:""; width:28px; height:2px; background:var(--amber); display:inline-block;}
+  .btn{display:inline-flex; align-items:center; gap:8px; font-family:'Oswald',sans-serif; font-size:15px; letter-spacing:0.04em; text-transform:uppercase; font-weight:600; padding:14px 28px; border-radius:2px; transition:all .15s ease; cursor:pointer; border:2px solid transparent;}
+  .btn-amber{background:var(--amber); color:var(--navy-dark);}
+  .btn-amber:hover{background:#ffb638;}
+  .btn-outline{border-color:rgba(255,255,255,0.55); color:#fff;}
+  .btn-outline:hover{border-color:#fff; background:rgba(255,255,255,0.08);}
+  .btn-navy{background:var(--navy); color:#fff;}
+  .btn-navy:hover{background:var(--navy-mid);}
+  .wrap{padding: 0px 32px;}
+  
+  /* ruler motif */
+  .ruler{display:flex; gap:4px; align-items:flex-end; height:22px;}
+  .ruler span{width:2px; background:var(--amber); opacity:.55;}
+  .ruler span:nth-child(4n){height:100%;}
+  .ruler span:not(:nth-child(4n)){height:45%;}
+
+  /* === PADDINGI ZA SVAKI SECTION POSEBNO (DESKTOP) === */
+  .sec-topbar { background:var(--navy-dark); color:#cfd8e2; font-size:13px; padding: 0; }
+  .sec-header { background:#fff; border-bottom:1px solid var(--line); position:relative; z-index:20; padding: 0; }
+  .sec-hero { padding: 0; }
+  .sec-stats { background:var(--navy); color:#fff; padding: 0; }
+  .sec-about { padding: 96px 0; }
+  .sec-how { background:#fff; padding: 96px 0; }
+  .sec-products { background:var(--cream); padding: 96px 0; }
+  .sec-why { background:var(--navy-dark); color:#fff; padding: 96px 0; }
+  .sec-testi { background:#fff; padding: 96px 0; }
+  .sec-cta { background:var(--navy); color:#fff; padding: 96px 0; }
+  .sec-footer { background:var(--navy-dark); color:#9fb0bf; padding: 64px 0 24px; }
+
+  /* topbar unutrašnjost */
+  .topbar-content{display:flex; justify-content:space-between; align-items:center; height:38px;}
+  .topbar-right{display:flex; gap:22px;}
+
+  /* header unutrašnjost */
+  .header-content{display:flex; align-items:center; justify-content:space-between; height:84px;}
+  nav.main{display:flex; gap:34px;}
+  nav.main a{font-family:'Oswald',sans-serif; font-size:14px; letter-spacing:0.05em; text-transform:uppercase; font-weight:600; color:var(--navy); padding:6px 0; border-bottom:2px solid transparent;}
+  nav.main a:hover{border-color:var(--amber);}
+  .header-cta{display:flex; align-items:center; gap:16px;}
+  .header-phone{font-family:'Oswald',sans-serif; font-weight:600; font-size:16px; color:var(--navy);}
+  .header-phone span{display:block; font-family:'Inter',sans-serif; font-size:11px; font-weight:400; color:var(--gray); text-transform:none; letter-spacing:0;}
+
+  /* HAMBURGER MENI STILOVI */
+  .burger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 26px;
+    height: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 30;
+  }
+  .burger-menu span {
+    width: 100%;
+    height: 2px;
+    background-color: var(--navy);
+    transition: all 0.3s ease;
+  }
+  
+  .mobile-nav {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: var(--white);
+    z-index: 25;
+    padding: 120px 32px 40px;
+    flex-direction: column;
+    gap: 20px;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+  }
+  .mobile-nav.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+    display: flex;
+  }
+  .mobile-nav a {
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: var(--navy);
+    font-weight: 600;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 10px;
+  }
+  
+  /* Specijalni stil za dugme na kraju mobilnog menija */
+  .mobile-nav a.btn-mobile-menu {
+    margin-top: 10px;
+    border-bottom: none;
+    padding: 14px;
+    text-align: center;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 2px;
+    font-size: 16px;
+  }
+  .mobile-nav a.btn-mobile-menu:hover {
+    background: var(--navy-mid);
+  }
+
+
+    /* Animacija burgera u 'X' i podizanje na višu poziciju kada je meni otvoren */
+   .burger-menu.active {position: fixed; top: 24px; right: 24px; z-index: 999;}
+   .burger-menu.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+   .burger-menu.active span:nth-child(2) { opacity: 0; }
+   .burger-menu.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+  /* hero unutrašnjost */
+  .hero{position:relative; min-height:640px; display:flex; align-items:center; color:#fff; overflow:hidden;}
+  .hero-image{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 30%; z-index:0;}
+  .hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(8,28,48,0.94) 20%,rgba(8,28,48,0.75) 48%,rgba(8,28,48,0.35) 78%);}
+  .hero-content{position:relative; z-index:2;}
+  .hero h1{font-size:46px; line-height:1.1; color:#fff; margin-bottom:18px; font-family:'Oswald',sans-serif; text-transform:uppercase; font-weight:600;}
+  .hero h1 em{color:var(--amber); font-style:normal;}
+  .hero p.lead{font-size:17px; color:#d7dee5; max-width:480px; margin-bottom:34px;}
+  .hero-actions{display:flex; gap:14px; margin-bottom:56px; flex-wrap:wrap;}
+  .hero-trust{display:flex; gap:36px; padding-top:28px; border-top:1px solid rgba(255,255,255,0.18); flex-wrap:wrap;}
+  .hero-trust-item{display:flex; align-items:center; gap:10px; font-size:13px; color:#c9d3dd;}
+  .hero-trust-item .dot{width:6px; height:6px; background:var(--amber); flex-shrink:0;}
+
+  /* stats bar unutrašnjost */
+  .stats-grid{display:grid; grid-template-columns:repeat(4,1fr); padding:38px 0;}
+  .stat{text-align:center; border-left:1px solid rgba(255,255,255,0.14); padding:6px 12px;}
+  .stat:first-child{border-left:none;}
+  .stat .num{font-family:'Oswald',sans-serif; font-size:38px; font-weight:600; color:var(--amber); line-height:1;}
+  .stat .label{font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#c9d3dd; margin-top:8px;}
+
+  /* naslovi sekcija */
+  .section-head{max-width:640px; margin-bottom:52px;}
+  .section-head h2{font-size:34px; margin-bottom:16px;}
+  .section-head p{color:var(--gray); font-size:16px;}
+  .center{text-align:center; margin-left:auto; margin-right:auto;}
+
+  /* about unutrašnjost */
+  .about-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:64px; align-items:center;}
+  .about-copy p{color:var(--gray); font-size:16px; margin-bottom:18px;}
+  .about-badges{display:flex; flex-direction:column; gap:16px; margin-top:28px;}
+  .about-badge{display:flex; gap:14px; align-items:flex-start;}
+  .about-badge .num{font-family:'Oswald',sans-serif; font-weight:600; color:var(--amber-dark); font-size:20px; min-width:32px;}
+  .about-badge strong{display:block; font-family:'Oswald',sans-serif; font-size:15px; text-transform:uppercase; letter-spacing:.02em; color:var(--navy);}
+  .about-badge span{font-size:14px; color:var(--gray);}
+  .ruler-panel{background:var(--navy); border-radius:2px; padding:40px; color:#fff; position:relative;}
+  .ruler-panel .ruler{height:220px; justify-content:space-between;}
+  .ruler-panel .ruler span{background:var(--amber);}
+  .ruler-caption{margin-top:22px; font-size:13px; color:#c9d3dd; text-align:center;}
+  .ruler-caption strong{color:var(--amber); font-family:'Oswald',sans-serif; font-size:15px;}
+
+  /* how it works unutrašnjost */
+  .how-steps{display:grid; grid-template-columns:repeat(4,1fr); gap:0;}
+  .how-step{padding:0 26px 0 0; position:relative;}
+  .how-step:not(:last-child)::after{content:""; position:absolute; top:22px; right:-2px; width:100%; border-top:1px dashed var(--line);}
+  .how-step .n{font-family:'Oswald',sans-serif; font-size:15px; font-weight:600; color:var(--amber-dark); background:#FCEFD6; width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-bottom:18px; position:relative; z-index:1;}
+  .how-step h3{font-size:16px; margin-bottom:8px; color:var(--navy); font-family:'Oswald',sans-serif; text-transform:uppercase;}
+  .how-step p{font-size:14px; color:var(--gray);}
+
+  /* products unutrašnjost */
+  .product-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
+  .product-card{background:#fff; border:1px solid var(--line); display:flex; flex-direction:column; transition:box-shadow .15s ease;}
+  .product-card:hover{box-shadow:0 12px 28px rgba(11,42,71,0.1);}
+  .product-img{overflow:hidden; position:relative;}
+  .product-img img{width:100%; height:100%; object-fit:cover;}
+  .product-tag{position:absolute; top:12px; left:12px; background:var(--navy); color:#fff; font-family:'Oswald',sans-serif; font-size:11px; letter-spacing:.06em; text-transform:uppercase; padding:5px 10px;}
+  .product-body{padding:22px; display:flex; flex-direction:column; gap:14px; flex:1;}
+  .product-body h3{font-size:17px; color:var(--navy);}
+  .spec-list{display:grid; grid-template-columns:1fr 1fr; gap:8px 14px; font-size:13px; color:var(--gray); border-top:1px solid var(--line); padding-top:14px;}
+  .spec-list b{color:var(--ink); font-weight:600; display:block; font-size:12px; text-transform:uppercase; letter-spacing:.03em; color:var(--gray);}
+  .spec-list .val{color:var(--navy); font-weight:600; font-size:14px;}
+  .product-cta{margin-top:auto; display:flex; gap:10px;}
+  .product-cta .btn{flex:1; justify-content:center; font-size:13px; padding:12px;}
+
+  /* why us unutrašnjost */
+  .why .section-head h2{color:#fff;}
+  .why .section-head p{color:#b7c2cd;}
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .why-card{background:var(--navy-mid); padding:30px 24px; border-top:3px solid var(--amber);}
+  .why-card i{width:40px; height:40px; display:block; margin-bottom:20px;}
+  .why-card h3{color:#fff; font-size:16px; margin-bottom:10px; font-family:'Oswald',sans-serif; text-transform:uppercase;}
+  .why-card p{font-size:13.5px; color:#b7c2cd;}
+
+  /* testimonials unutrašnjost */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
+  .testi-card{background:var(--cream); padding:30px 26px; border-left:3px solid var(--amber);}
+  .testi-quote{font-size:15px; color:var(--ink); margin-bottom:22px; line-height:1.65;}
+  .testi-person{display:flex; align-items:center; gap:12px;}
+  .testi-avatar{width:40px; height:40px; border-radius:50%; background:var(--navy); color:var(--amber); font-family:'Oswald',sans-serif; font-weight:600; display:flex; align-items:center; justify-content:center; font-size:14px;}
+  .testi-person strong{display:block; font-size:14px; color:var(--navy);}
+  .testi-person span{font-size:12.5px; color:var(--gray);}
+
+  /* cta / form unutrašnjost */
+  .cta-grid{display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start;}
+  .cta-grid h2{color:#fff; font-size:32px; margin-bottom:18px;}
+  .cta-grid p{color:#c9d3dd; margin-bottom:28px; font-size:15px;}
+  .cta-phone-box{display:flex; align-items:center; gap:16px; background:var(--navy-mid); padding:20px 24px; margin-bottom:16px;}
+  .cta-phone-box .lbl{font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:#9fb0bf; display:block; margin-bottom:4px;}
+  .cta-phone-box .num{font-family:'Oswald',sans-serif; font-size:22px; font-weight:600; color:var(--amber);}
+  form.inquiry{background:#fff; padding:32px; display:flex; flex-direction:column; gap:14px;}
+  form.inquiry label{font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--gray); font-weight:600;}
+  form.inquiry input, form.inquiry select, form.inquiry textarea{border:1px solid var(--line); padding:12px 14px; font-family:'Inter',sans-serif; font-size:14px; color:var(--ink); background:var(--cream);}
+  form.inquiry .row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  form.inquiry .field{display:flex; flex-direction:column; gap:6px;}
+  form.inquiry button{margin-top:6px;}
+
+  /* footer unutrašnjost */
+  .footer-grid{display:grid; grid-template-columns:1.2fr 0.8fr 0.8fr 1.2fr; gap:32px; padding-bottom:44px; border-bottom:1px solid rgba(255,255,255,0.1);}
+  .footer-logo img{margin-bottom:16px; filter:brightness(0) invert(1);}
+  .footer-grid p{font-size:13.5px; line-height:1.7;}
+  .footer-grid h5{color:#fff; font-family:'Oswald',sans-serif; font-size:14px; letter-spacing:.05em; text-transform:uppercase; margin-bottom:18px;}
+  .footer-grid ul{list-style:none; display:flex; flex-direction:column; gap:10px; font-size:13.5px;}
+  .footer-bottom{display:flex; justify-content:space-between; align-items:center; padding-top:22px; font-size:12.5px;}
+  .footer-grid h3{color:#F5A623;font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:18px;}
+  
+  .footer-socials {display: flex; justify-content: center; gap: 16px;margin-top: 20px;}
+  .footer-socials a {color: var(--amber); transition: color 0.2s ease, transform 0.2s ease; display: inline-flex;}
+  .footer-socials a:hover {color: #ffb638; transform: translateY(-2px);}
+  
+  .footer-credits { color: #9fb0bf; }
+  .footer-credits a { color: var(--white); font-weight: 600; transition: color 0.2s ease; }
+  .footer-credits a:hover { color: var(--amber); }
+  .footer-credits .ig-link { color: #ffb638; }
+  .footer-credits .ig-link:hover { color: var(--white); }
+
+  @media (max-width:768px) {
+  .footer-bottom { flex-direction: column; text-align: center; gap: 12px; }
+  }
+
+  /* === RESPONSIVE STYLING & MEDIA QUERIES === */
+  @media (min-width:1024px){.hero{min-height: 680px;}}
+  @media (max-width:1024px){
+    .wrap { padding: 0 24px; }
+    .product-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .why-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .hero{min-height: 680px;}
+  }
+
+  @media (max-width:900px){
+    nav.main, .header-phone, .header-content .btn-navy { display:none; } /* Kompletno sklanjamo dugme sa mobilnog zaglavlja */
+    .burger-menu { display: flex; } 
+    .mobile-nav { display: flex; } 
+    
+    .hero h1{font-size:38px;}
+    .about-grid, .cta-grid{grid-template-columns:1fr; gap: 40px;}
+    .stats-grid, .how-steps, .testi-grid{grid-template-columns:repeat(2,1fr);}
+    .stats-grid { padding: 24px 0; }
+    .how-step { padding: 0 10px 20px 0; }
+    .how-step:not(:last-child)::after { display: none; }
+    .footer-grid{grid-template-columns:1fr; gap: 32px;}
+    
+    /* === PADDINGI ZA MOBILNE UREĐAJE (<900px) === */
+    .sec-about { padding: 64px 0; }
+    .sec-how { padding: 64px 0; }
+    .sec-products { padding: 64px 0; }
+    .sec-why { padding: 64px 0; }
+    .sec-testi { padding: 64px 0; }
+    .sec-cta { padding: 64px 0; }
+    .wrap {padding: 0px 24px;}
+    .hero{min-height: 740px;}
+  }
+
+  @media (max-width:768px){
+    .topbar-content { flex-direction: column; height: auto; padding: 8px 0; gap: 4px; text-align: center; }
+    .topbar-right { flex-direction: column; gap: 4px; }
+    .stats-grid { grid-template-columns: 1fr; gap: 20px; }
+    .stat { border-left: none; border-bottom: 1px solid rgba(255,255,255,0.14); padding-bottom: 16px; }
+    .stat:last-child { border-bottom: none; padding-bottom: 0; }
+    .product-grid { grid-template-columns: 1fr; max-width: 450px; margin: 0 auto; }
+    .why-grid { grid-template-columns: 1fr; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .how-steps { grid-template-columns: 1fr; }
+    .how-step { padding-right: 0; }
+    form.inquiry { padding: 20px; }
+    .footer-bottom { flex-direction: column; text-align: center; gap: 10px; }
+    .wrap {padding: 0px 24px;
+  }
+
+  @media (max-width:480px){
+    .hero{min-height: 740px;}
+    .hero h1{font-size:30px;}
+    .hero p.lead { font-size: 15px; }
+    .btn { width: 100%; justify-content: center; }
+    .hero-actions { flex-direction: column; width: 100%; }
+    .hero-trust { gap: 16px; }
+    form.inquiry .row { grid-template-columns: 1fr; }
+    .section-head h2 { font-size: 26px; }
+    .ruler-panel { padding: 20px; }
+    .wrap {padding: 10px 24px;
+  }
+</style>
+</head>
+<body>
+
+<!-- SECTION: TOPBAR -->
+<section class="sec-topbar">
+  <div class="wrap">
+    <div class="topbar-content">
+      <div class="topbar-item">
+        <!-- Ikonica za lokaciju -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        Maksima Gorkog 33, 22240 Šid, Srbija
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-item">
+          <!-- Ikonica za email -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          rentmovelogistic@gmail.com
+        </div>
+        <div class="topbar-item">
+          <!-- Ikonica za radno vreme -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          Pon–Sub 08–16h | Povoljna cena najma korpe
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: HEADER -->
+<section class="sec-header">
+  <div class="wrap">
+    <div class="header-content">
+      <img src="images/logo-rent-move-logistic.webp" srcset="images/logo-rent-move-logistic.webp 1x, images/logo-rent-move-logistic.webp 1.5x" width="155" height="50" fetchpriority="high" alt="Rent Move Logistic Šid Logo" class="logo-img">
+      
+      <!-- Desktop Navigacija -->
+      <nav class="main">
+        <a href="#pocetna">Početna</a>
+        <a href="#vozni-park">Renta platformi</a>
+        <a href="#usluge">Usluge prevoza</a>
+        <a href="#upit">Kontakt</a>
+      </nav>
+      
+      <!-- Mobilna Navigacija (Burger Meni) -->
+      <nav class="mobile-nav" id="mobileNav">
+        <a href="#pocetna">Početna</a>
+        <a href="#vozni-park">Renta platformi</a>
+        <a href="#usluge">Usluge prevoza</a>
+        <a href="#upit">Kontakt</a>
+        <!-- Dugme koje se pojavljuje SAMO unutar mobilnog menija na dnu -->
+        <a href="#upit" class="btn-mobile-menu">Zatraži ponudu</a>
+      </nav>
+
+      <div class="header-cta">
+        <div class="header-phone">064 03 25 265<span>Pozovite za brzu ponudu</span></div>
+        <!-- Ovo dugme se vidi na desktopu, a nestaje na mobilnom (max-width: 900px) -->
+        <a class="btn btn-navy" href="#upit">Zatraži ponudu</a>
+        
+        <!-- Burger dugme -->
+        <button class="burger-menu" id="burgerBtn" aria-label="Otvori meni">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: HERO -->
+<section class="sec-hero hero" id="pocetna">
+  <img src="images/main-slider.webp" alt="Makazasta platforma za rad na visini Rent Move Logistic" class="hero-image" fetchpriority="high" decoding="async">
+  <div class="hero-overlay"></div>
+  <div class="wrap">
+    <div class="hero-content">
+      <div class="eyebrow" style="color:var(--amber);">Iznajmljivanje korpe za rad na visini cena</div>
+      <h1>Iznajmljivanje makazastih platformi, zamena kamiona sa korpom</h1>
+      <p class="lead">Iznajmljujemo i servisiramo naše pouzdane makazaste platforme za firme kojima rad na visini ne sme da bude rizik. Najbolja cena, brza isporuka i vrhunska makazasta platforma za vaš projekat. Iznajmljivanje korpe za rad na visini u Šidu, Sremskoj Mitrovici, Beogradu, Novom Sadu i celoj Srbiji.</p>
+      <div class="hero-actions">
+        <a class="btn btn-amber" href="#upit">Zatraži ponudu</a>
+        <a class="btn btn-outline" href="tel:0640325265">Pozovi: 064 03 25 265</a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item"><span class="dot"></span>Kamioni sa korpom i platforme</div>
+        <div class="hero-trust-item"><span class="dot"></span>Dizel i elektro platforme</div>
+        <div class="hero-trust-item"><span class="dot"></span>Prevoz na lokaciju uključen</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<!-- SECTION: STATS -->
+<section class="sec-stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat"><div class="num">7</div><div class="label">Modela platformi</div></div>
+      <div class="stat"><div class="num">12m</div><div class="label">Maksimalna radna visina</div></div>
+      <div class="stat"><div class="num">24h</div><div class="label">Isporuka na teren</div></div>
+      <div class="stat"><div class="num">100%</div><div class="label">Tehnička kontrola pre najma</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: ABOUT -->
+<section class="sec-about" id="o-nama">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <div class="eyebrow">Rent Move Logistic Šid</div>
+      <h2 style="font-size:30px; margin-bottom:20px;">Iznajmljivanje korpe za rad na visini i makazaste platforme.</h2>
+      <p>Rent Move Logistic je osnovan sa jasnim ciljem: da firmama koje rade na visini obezbedi pouzdanu, tehnički ispravnu i uvek dostupnu opremu uz opciju logistike za kamione sa korpom i makazaste platforme.</p>
+      <p>Specijalizovani smo za makazaste platforme za rad na visini — jer znamo da visina ne trpi greške. Naš tim poseduje tehničko znanje, iskustvo i operativnu preciznost koja čini razliku na svakom projektu, a naša cena iznajmljivanja je maksimalno konkurentna.</p>
+      <div class="about-badges">
+        <div class="about-badge"><div class="num">01</div><div><strong>Redovan servis</strong><span>Svaka makazasta platforma prolazi tehničku kontrolu pre svakog najma.</span></div></div>
+        <div class="about-badge"><div class="num">02</div><div><strong>Stručna podrška</strong><span>Pomažemo da odaberete pravu visinu, model i način rada za bezbedan rad na visini.</span></div></div>
+        <div class="about-badge"><div class="num">03</div><div><strong>Logistika uključena</strong><span>Prevoz opreme organizujemo mi — rešenja za kamione sa korpom i platforme bez stresa.</span></div></div>
+      </div>
+    </div>
+    <div class="ruler-panel">
+      <div class="ruler">
+        <span style="height:30%"></span><span style="height:45%"></span><span style="height:30%"></span><span style="height:100%"></span>
+        <span style="height:30%"></span><span style="height:45%"></span><span style="height:30%"></span><span style="height:80%"></span>
+        <span style="height:30%"></span><span style="height:45%"></span><span style="height:30%"></span><span style="height:60%"></span>
+        <span style="height:30%"></span><span style="height:45%"></span><span style="height:30%"></span><span style="height:40%"></span>
+      </div>
+      <div class="ruler-caption"><strong>12 metara</strong><br>najveća radna visina u našem voznom parku</div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: HOW IT WORKS -->
+<section class="sec-how" id="usluge">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Povoljna cena i lak najam</div>
+      <h2>Od poziva do platforme na terenu</h2>
+    </div>
+    <div class="how-steps">
+      <div class="how-step"><div class="n">1</div><h3>Upit za korpe i kamione</h3><p>Pozovete nas ili pošaljete upit — kažete šta radite i koja vam je potrebna korpa za rad na visini.</p></div>
+      <div class="how-step"><div class="n">2</div><h3>Predlog mašine</h3><p>Predlažemo model (makazasta platforma ili kamion) koji odgovara terenu, nosivosti i roku.</p></div>
+      <div class="how-step"><div class="n">3</div><h3>Isporuka na lokaciju</h3><p>Platformu dovozimo direktno na lokaciju, spremnu za rad, po dogovorenoj ceni.</p></div>
+      <div class="how-step"><div class="n">4</div><h3>Podrška i preuzimanje</h3><p>Tokom najma smo dostupni, a po završetku preuzimamo opremu.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: PRODUCTS -->
+<section class="sec-products" id="vozni-park">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Makazaste platforme i kamioni sa korpom</div>
+      <h2>Naše makazaste platforme za rad na visini</h2>
+      <p>Pogledajte ponudu modela za iznajmljivanje korpe za rad na visini. Dizel i elektro pogon, za radne visine od 7 do 12 metara po odličnim cenama.</p>
+    </div>
+    <div class="product-grid">
+
+      <!-- MAŠINA 1 -->
+      <div class="product-card">
+        <div class="product-img"><span class="product-tag">Dizel</span><img src="images/Makazasta-platforma-Genie-GS3268RT.webp" alt="Iznajmljivanje makazaste platforme Genie GS3268RT dizel cena"></div>
+        <div class="product-body">
+          <h3>Makazasta platforma Genie GS3268RT</h3>
+          <div class="spec-list">
+            <div><b>Radna visina</b><span class="val">12 m</span></div>
+            <div><b>Nosivost</b><span class="val">450 kg</span></div>
+            <div><b>Dimenzije</b><span class="val">328×173 cm</span></div>
+            <div><b>Težina</b><span class="val">4000 kg</span></div>
+          </div>
+          <div class="product-cta"><a class="btn btn-amber" href="tel:0640325265">Pozovi</a><a class="btn" style="border:1px solid var(--line); color:var(--navy);" href="#upit">Cena / Upit</a></div>
+        </div>
+      </div>
+
+      <!-- MAŠINA 2 -->
+      <div class="product-card">
+        <div class="product-img"><span class="product-tag">Dizel · 4x4</span><img src="images/Makazasta-platforma-genie-gs2668.webp" alt="Najam makazaste platforme Genie GS2668 4x4 dizel"></div>
+        <div class="product-body">
+          <h3>Makazasta platforma Genie GS2668</h3>
+          <div class="spec-list">
+            <div><b>Radna visina</b><span class="val">10 m</span></div>
+            <div><b>Nosivost</b><span class="val">450 kg</span></div>
+            <div><b>Dimenzije</b><span class="val">267×173 cm</span></div>
+            <div><b>Težina</b><span class="val">3000 kg</span></div>
+          </div>
+          <div class="product-cta"><a class="btn btn-amber" href="tel:0640325265">Pozovi</a><a class="btn" style="border:1px solid var(--line); color:var(--navy);" href="#upit">Cena / Upit</a></div>
+        </div>
+      </div>
+
+      <!-- MAŠINA 3 -->
+      <div class="product-card">
+        <div class="product-img"><span class="product-tag">Elektro</span><img src="images/Genie-GS-1932.webp" alt="Rentiranje elektro makazaste platforme Genie GS-1932"></div>
+        <div class="product-body">
+          <h3>Makazasta platforma Genie GS-1932</h3>
+          <div class="spec-list">
+            <div><b>Radna visina</b><span class="val">7.72 m</span></div>
+            <div><b>Nosivost</b><span class="val">230 kg</span></div>
+            <div><b>Dimenzije</b><span class="val">1.6×0.81 m</span></div>
+            <div><b>Težina</b><span class="val">1500 kg</span></div>
+          </div>
+          <div class="product-cta"><a class="btn btn-amber" href="tel:0640325265">Pozovi</a><a class="btn" style="border:1px solid var(--line); color:var(--navy);" href="#upit">Cena / Upit</a></div>
+        </div>
+      </div>
+
+      <!-- MAŠINA 4 -->
+      <div class="product-card">
+        <div class="product-img"><span class="product-tag">Elektro</span><img src="images/Genie-GS-3246.webp" alt="Najam elektro platforme za rad na visini Genie GS-3246"></div>
+        <div class="product-body">
+          <h3>Makazasta platforma Genie GS-3246</h3>
+          <div class="spec-list">
+            <div><b>Radna visina</b><span class="val">11.72 m</span></div>
+            <div><b>Nosivost</b><span class="val">320 kg</span></div>
+            <div><b>Dimenzije</b><span class="val">2.25×1.15 m</span></div>
+            <div><b>Težina</b><span class="val">2800 kg</span></div>
+          </div>
+          <div class="product-cta"><a class="btn btn-amber" href="tel:0640325265">Pozovi</a><a class="btn" style="border:1px solid var(--line); color:var(--navy);" href="#upit">Cena / Upit</a></div>
+        </div>
+      </div>
+
+      <!-- MAŠINA 5 -->
+      <div class="product-card">
+        <div class="product-img"><span class="product-tag">Elektro</span><img src="images/Genie-GS-2032.webp" alt="Iznajmljivanje makazaste platforme Genie GS-2032 na struju"></div>
+        <div class="product-body">
+          <h3>Makazasta platforma Genie GS-2032</h3>
+          <div class="spec-list">
+            <div><b>Radna visina</b><span class="val">8.19 m</span></div>
+            <div><b>Nosivost</b><span class="val">350 kg</span></div>
+            <div><b>Dimenzije</b><span class="val">2.25×0.8 m</span></div>
+            <div><b>Težina</b><span class="val">1830 kg</span></div>
+          </div>
+          <div class="product-cta"><a class="btn btn-amber" href="tel:0640325265">Pozovi</a><a class="btn" style="border:1px solid var(--line); color:var(--navy);" href="#upit">Cena / Upit</a></div>
+        </div>
+      </div>
+
+      <!-- MAŠINA 6 -->
+      <div class="product-card">
+        <div class="product-img"><span class="product-tag">Dizel</span><img src="images/GENIE-GS-2668-RT.webp" alt="Dizel makazasta platforma Genie GS-2668 RT terenska"></div>
+        <div class="product-body">
+          <h3>Makazasta platforma Genie GS-2668 RT</h3>
+          <div class="spec-list">
+            <div><b>Radna visina</b><span class="val">9.92 m</span></div>
+            <div><b>Nosivost</b><span class="val">454 kg</span></div>
+            <div><b>Dimenzije</b><span class="val">328×173 cm</span></div>
+            <div><b>Težina</b><span class="val">3656 kg</span></div>
+          </div>
+          <div class="product-cta"><a class="btn btn-amber" href="tel:0640325265">Pozovi</a><a class="btn" style="border:1px solid var(--line); color:var(--navy);" href="#upit">Cena / Upit</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: WHY US -->
+<section class="sec-why why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="color:var(--amber);">Kamioni sa korpom i makazaste platforme cena</div>
+      <h2>Šta nas izdvaja na tržištu</h2>
+      <p>Nismo samo firma za iznajmljivanje korpe za rad na visini — tu smo kao vaša kompletna logistika tokom celog procesa.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><h3>Servis za makazaste platforme</h3><p>Svaka makazasta platforma iz voznog parka redovno se održava i prolazi tehničku kontrolu pre svakog najma.</p></div>
+      <div class="why-card"><h3>Efikasnost i bezbednost</h3><p>Vodimo računa o rokovima, bezbednosti i tehničkoj ispravnosti mašina za rad na visini — kod nas nema slučajnosti.</p></div>
+      <div class="why-card"><h3>Najbolji odnos cene i kvaliteta</h3><p>Pomažemo da odaberete pravu visinu, model i način rada, u skladu sa terenom i vašim budžetom.</p></div>
+      <div class="why-card"><h3>Logistika za kamione sa korpom</h3><p>Pored opreme obezbeđujemo i prevoz na lokaciju — sve na jednom mestu, bez dodatne organizacije i skrivenih troškova.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: TESTIMONIALS -->
+<section class="sec-testi testi">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">Zadovoljni klijenti</div>
+      <h2>Šta kažu firme koje su iznajmljivale naše korpe za rad na visini</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p class="testi-quote">"Makazasta platforma je stigla na vreme, tehnički besprekorna. Najpovoljnija cena iznajmljivanja korpe u okolini."</p>
+        <div class="testi-person"><div class="testi-avatar">MP</div><div><strong>Milan P.</strong><span>Izvođač radova, Novi Sad</span></div></div>
+      </div>
+      <div class="testi-card">
+        <p class="testi-quote">"Tim je predložio elektro model umesto dizela za rad u hali. Kamioni sa korpom i platforme su im nove i vrhunski održavane."</p>
+        <div class="testi-person"><div class="testi-avatar">JS</div><div><strong>Jovana S.</strong><span>Menadžer projekta, Šid</span></div></div>
+      </div>
+      <div class="testi-card">
+        <p class="testi-quote">"Prevoz i preuzimanje su uključeni u cenu. Iznajmljivanje korpe za rad na visini bez ikakvih komplikacija. Sve preporuke."</p>
+        <div class="testi-person"><div class="testi-avatar">DR</div><div><strong>Dragan R.</strong><span>Vlasnik građevinske firme</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: CTA / FORM -->
+<section class="sec-cta" id="upit">
+  <div class="wrap cta-grid">
+    <div>
+      <div class="eyebrow" style="color:var(--amber);">Iznajmljivanje korpe za rad na visini cena</div>
+      <h2>Saznajte cenu najma za makazaste platforme i kamione sa korpom</h2>
+      <p>Pošaljite kratak upit ili pozovite direktno — odgovaramo isti dan i predlažemo model koji odgovara vašem terenu, potrebama i budžetu.</p>
+      <div class="cta-phone-box">
+        <div><span class="lbl">Pozovite direktno</span><span class="num">064 03 25 265</span></div>
+      </div>
+      <div class="cta-phone-box"><div><span class="lbl">Email</span><span class="num" style="font-size:16px;">rentmovelogistic@gmail.com</span></div></div>
+    </div>
+    
+    <!-- FORMA POVEZANA NA PHP -->
+    <form class="inquiry" action="slanje.php" method="POST">
+
+      <div class="field">
+        <label for="ime">Ime i prezime / Firma</label>
+        <input id="ime" name="ime" type="text" placeholder="Vaše ime" required>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="telefon">Telefon</label>
+          <input id="telefon" name="telefon" type="text" placeholder="06X XXX XXXX" required>
+        </div>
+    
+        <div class="field">
+          <label for="email">E-mail adresa</label>
+          <input id="email" name="email" type="email" placeholder="vas@email.com" required>
+        </div>
+      </div>
+    
+      <div class="field">
+        <label for="platforma">Šta vas zanima (Makazaste platforme)</label>
+        <select id="platforma" name="platforma">
+          <option value="Nisam siguran/na — predložite">Nisam siguran/na — predložite</option>
+          <option value="Genie GS3268RT">Genie GS3268RT</option>
+          <option value="Genie GS2668">Genie GS2668</option>
+          <option value="Genie GS-1932">Genie GS-1932</option>
+          <option value="Genie GS-3246">Genie GS-3246</option>
+          <option value="Genie GS-2032">Genie GS-2032</option>
+          <option value="Genie GS-2668 RT">Genie GS-2668 RT</option>
+        </select>
+      </div>
+    
+      <div class="field">
+        <label for="poruka">Poruka (Lokacija, visina, period rada)</label>
+        <textarea 
+          id="poruka" 
+          name="poruka" 
+          rows="3" 
+          placeholder="Opišite lokaciju, radnu visinu i period najma kako bismo formirali cenu" required></textarea>
+      </div>
+    
+      <button class="btn btn-amber" type="submit">
+        Pošalji upit za cenu
+      </button>
+    
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- SECTION: FOOTER -->
+<section class="sec-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <!-- Kolona 1: O nama i Logo -->
+    <div>
+      <div class="footer-logo">
+        <img src="images/logo-rent-move-logistic.webp" srcset="images/logo-rent-move-logistic.webp 1x, images/logo-rent-move-logistic.webp 1.5x" width="155" height="50" fetchpriority="high" alt="Rent Move Logistic Šid Logo" class="logo-img">
+      </div>
+      <p>Rent Move Logistic je specijalizovan za iznajmljivanje korpe za rad na visini, makazaste platforme i kamione sa korpom, uz kompletnu uslugu prevoza opreme na teren.</p>
+      
+      <!-- Društvene mreže centrirane ispod teksta -->
+    <div class="footer-socials">
+      <a href="https://www.facebook.com/rentmovelogistic/" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+      </a>
+      <a href="https://www.instagram.com/rentmovelogistic/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      </a>
+      <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+      </a>
+      <a href="viber://chat?number=+381640325265" aria-label="Viber">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      </a>
+      <a href="https://wa.me/+381640325265" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+      </a>
+    </div>
+    </div>
+      
+      <!-- Kolona 2: Glavni Meni -->
+      <div>
+        <h3>Meni</h3>
+        <ul>
+          <li><a href="#pocetna">Početna</a></li>
+          <li><a href="#o-nama">O nama</a></li>
+          <li><a href="#vozni-park">Renta platformi</a></li>
+          <li><a href="#usluge">Usluge prevoza</a></li>
+          <li><a href="#upit">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolona 3: Meni za Mašine -->
+      <div>
+        <h3>Naše Mašine</h3>
+        <ul>
+          <li><a href="#makazaste">Genie GS3268RT</a></li>
+          <li><a href="#zglobne">Genie GS2668</a></li>
+          <li><a href="#teleskopske">Genie GS-1932</a></li>
+          <li><a href="#kamioni">Genie GS-3246</a></li>
+          <li><a href="#samohodne">Genie GS-2032</a></li>
+          <li><a href="#samohodne">Genie GS-2668 RT</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolona 4: Kontakt i podaci -->
+      <div>
+        <h3>Kontakt & Lokacija</h3>
+        <ul>
+          <li>Adresa: Maksima Gorkog 33, 22240 Šid, Srbija</li>
+          <li>Telefon: +381 64 03 25 265</li>
+          <li>E-mail: rentmovelogistic@gmail.com</li>
+          <li>Matični broj: 67307321</li>
+          <li>PIB: 114077676</li>
+        </ul>
+      </div>
+    </div>
+        <div class="footer-bottom">
+          <span class="footer-copy">Copyright © 2026 Rent Move Logistic. Povoljna cena za iznajmljivanje korpe za rad na visini, makazasta platforma i kamioni sa korpom.</span>
+          <span class="footer-credits">Created by <a href="https://instagram.com/webdvdesign" target="_blank" rel="noopener">Vizido</a></span>
+        </div>
+  </div>
+</section>
+
+<!-- JAVASCRIPT ZA BURGER MENI -->
+<script>
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  const body = document.body;
+
+  burgerBtn.addEventListener('click', () => {
+    burgerBtn.classList.toggle('active');
+    mobileNav.classList.toggle('active');
+    body.classList.toggle('menu-open');
+  });
+
+  const mobileLinks = mobileNav.querySelectorAll('a');
+  mobileLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      burgerBtn.classList.remove('active');
+      mobileNav.classList.remove('active');
+      body.classList.remove('menu-open');
+    });
+  });
+</script>
+
+<!-- JAVASCRIPT ZA SLANJE FORME -->
+<script>
+document.querySelector('.inquiry').addEventListener('submit', function(e) {
+    e.preventDefault(); // Sprečava osvežavanje stranice
+    
+    const form = this;
+    const formData = new FormData(form);
+    const submitBtn = form.querySelector('button[type="submit"]');
+    
+    submitBtn.disabled = true;
+    submitBtn.innerText = "Slanje u toku...";
+
+    fetch('https://demo.vizido.rs/slanje.php', {
+        method: 'POST',
+        body: formData
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error('Server je vratio grešku ' + response.status + ' (Proverite da li je slanje.php u root folderu)');
+        }
+        return response.text();
+    })
+    .then(data => {
+        const odgovor = data.trim(); 
+
+        if (odgovor.startsWith('<!DOCTYPE') || odgovor.startsWith('<html')) {
+            alert('Greška: Server vraća HTML kod. Proverite da li je fajl slanje.php postavljen u glavni koren (public_html / root).');
+            submitBtn.disabled = false;
+            submitBtn.innerText = "Pošalji upit za cenu";
+            return;
+        }
+
+        if (odgovor === 'success') {
+            form.innerHTML = `
+                <div style="text-align: center; padding: 40px 20px; background: #fff; border-top: 4px solid var(--amber); border-radius: 2px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+                    <div style="width: 50px; height: 50px; background: #E8F5E9; color: #2E7D32; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-size: 24px; font-weight: bold;">✓</div>
+                    <h3 style="font-family: 'Oswald', sans-serif; text-transform: uppercase; color: var(--navy); margin-bottom: 8px; font-size: 22px;">Upit uspešno poslat!</h3>
+                    <p style="color: #5B6472; font-size: 15px;">Hvala Vam. Primili smo Vaše podatke i javićemo Vam se u najkraćem roku sa cenom.</p>
+                </div>
+            `;
+        } else {
+            alert('Greška sa servera: ' + odgovor);
+            submitBtn.disabled = false;
+            submitBtn.innerText = "Pošalji upit za cenu";
+        }
+    })
+    .catch(error => {
+        alert(error.message);
+        submitBtn.disabled = false;
+        submitBtn.innerText = "Pošalji upit za cenu";
+    });
+});
+</script>
+</body>
+</html>
